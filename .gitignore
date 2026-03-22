@@ -1,0 +1,9 @@
+venv/
+.env
+csvs/
+data/
+reports/
+logs/
+_pycache__/
+*.pyc
+.DS_Store

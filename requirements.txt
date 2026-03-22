@@ -1,0 +1,6 @@
+anthropic>=0.25.0
+yfinance>=0.2.36
+pandas>=2.0.0
+schedule>=1.2.0
+twilio>=8.0.0       # optional — only needed for SMS alerts
+python-dotenv-1.2.2
